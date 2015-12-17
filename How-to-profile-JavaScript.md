@@ -1,6 +1,6 @@
 >Note: this functionality may change in future
 
-NativeScript runtime for Android provides `__startCPUProfiler` and `__stopCPUProfiler` global functions which help you to profile your JavaScript code. Here is an exameple
+NativeScript runtime for Android provides `__startCPUProfiler` and `__stopCPUProfiler` global functions which help you to profile your JavaScript code. Here is an example
 ```JavaScript
 __startCPUProfiler("myprofile");
 // some JavaScript code
