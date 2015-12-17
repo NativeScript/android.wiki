@@ -10,4 +10,4 @@ This will create a new file with the following naming scheme `/sdcard/<package n
 ```bash
 adb pull /sdcard/org.nativescript.app1-myprofile-19388793.672149.cpuprofile
 ```
-The you can load it with Chrome DevTools.
+Then you can load the file with Chrome DevTools.
