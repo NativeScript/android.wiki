@@ -19,9 +19,11 @@ __startCPUProfiler("myprofile");
 __stopCPUProfiler("myprofile");
 ```
 
-
 This will create a new file with the following naming scheme `/sdcard/<package name>-<profile>-<timestamp>.cpuprofile`. For example, if your application package name is `org.nativescript.app1` then the output file will be named something like `org.nativescript.app1-myprofile-19388793.672149.cpuprofile`. Once you have a `*.cpuprofile` file you can pull it from the device with `adb pull` command. In our case the command will be:
 ```bash
 adb pull /sdcard/org.nativescript.app1-myprofile-19388793.672149.cpuprofile
 ```
+>NOTE: If there is not `.cpuprofile` file generated - try giving the app the `storage` permission explicitly by going to `settings -> app -> <myapp> -> permission` and enable the `storage` permission.
+
 Then you can load the file with Chrome DevTools.
+
