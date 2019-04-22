@@ -1,5 +1,3 @@
-# Internal working of the Static Binding Generator
-
 ## Overview of the NativeScript Android Generators
 Doing a build of a NativeScript application targeting Android, there are multiple generators which are ran and provide information about JS and native code, which would be used later by the runtime. More precisely, there are the Metadata Generator, Static Binding Generator and the DTS Generator. This document describes the way how the Static Binding Generator (SBG) works internally.
 
