@@ -1,4 +1,4 @@
-Paste the following code somewhere in the runtime's .cpp files and invoke `start_logger` providing a name for the logger (paste in e.g. `Runtime.cpp`'s `Runtime::Init` method). You should also `include <unistd.h>`
+Paste the following code somewhere in the runtime's .cpp files and invoke `start_logger` providing a name for the logger (paste in e.g. `Runtime.cpp`'s `Runtime::Init` method). You should also `include <unistd.h>` Huge thanks to: https://codelab.wordpress.com/2014/11/03/how-to-use-standard-output-streams-for-logging-in-android-apps/
 ```
 static int pfd[2];
 static pthread_t thr;
