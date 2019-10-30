@@ -36,3 +36,6 @@ int start_logger(const char *app_name)
     return 0;
 }
 ```
+
+Also, you may have in mind this library: https://sourceforge.net/p/pstreams/code/ci/master/tree/
+Perhaps it could be useful in similar cases.
