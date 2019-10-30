@@ -1,3 +1,5 @@
+# Currently used way of redirection
+
 Paste the following code somewhere in the runtime's .cpp files and invoke `start_logger` providing a name for the logger (paste in e.g. `Runtime.cpp`'s `Runtime::Init` method). You should also `include <unistd.h>` Huge thanks to: https://codelab.wordpress.com/2014/11/03/how-to-use-standard-output-streams-for-logging-in-android-apps/
 ```
 static int pfd[2];
@@ -37,5 +39,7 @@ int start_logger(const char *app_name)
 }
 ```
 
-Also, you may have in mind this library: https://sourceforge.net/p/pstreams/code/ci/master/tree/
+# Additional notes
+
+You may have in mind this library: https://sourceforge.net/p/pstreams/code/ci/master/tree/
 Perhaps it could be useful in similar cases.
